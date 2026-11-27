@@ -1,4 +1,4 @@
-from src import (day1)
+from src import (day1, day2)
 
 
 if __name__ == '__main__':
@@ -9,6 +9,9 @@ if __name__ == '__main__':
         if int(x) == 1:
             day1.puzzle1()
             day1.puzzle2()
+        elif int(x) == 2:
+            day2.puzzle1()
+            day2.puzzle2()
         else:
             print("Not a valid puzzle")
 
