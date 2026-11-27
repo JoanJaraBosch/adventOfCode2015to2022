@@ -17,4 +17,4 @@ def puzzle2():
             bow = l * w * h           # volume
             total += perimeter + bow
 
-    print("The elves need:", total, "feet of ribbon.")
+    print("The elves need: ", total, " feet of ribbon.")
